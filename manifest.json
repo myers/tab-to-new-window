@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Tab to New Window",
+  "version": "1.0.1",
+  "description": "Toolbar button that moves the current tab into a new window.",
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "action": {
+    "default_title": "Move tab to new window",
+    "default_icon": "icons/icon-dark.svg",
+    "theme_icons": [
+      { "light": "icons/icon-light.svg", "dark": "icons/icon-dark.svg", "size": 16 },
+      { "light": "icons/icon-light.svg", "dark": "icons/icon-dark.svg", "size": 32 }
+    ]
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+N" },
+      "description": "Move the current tab to a new window"
+    }
+  },
+  "background": { "scripts": ["background.js"] },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tab-to-new-window@mediabrainz.org",
+      "strict_min_version": "115.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}

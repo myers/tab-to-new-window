@@ -1,0 +1,4 @@
+*.zip
+*.xpi
+_to_delete/
+.DS_Store
